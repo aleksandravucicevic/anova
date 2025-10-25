@@ -1,0 +1,15 @@
+# Project directories
+/bin/
+
+# Logs
+*.log
+*.tmp
+*.bak
+*.swp
+
+# JARs
+*.jar
+
+# OS specific
+.DS_Store
+Thumbs.db
